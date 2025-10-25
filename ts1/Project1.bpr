@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<PROJECT>
+  <Identifier>TemperatureConverter_ENG</Identifier>
+  <Option Name="ProjectType">Application</Option>
+  <Option Name="MainUnit">Unit1.cpp</Option>
+</PROJECT>
